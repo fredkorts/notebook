@@ -1,0 +1,26 @@
+# Node
+node_modules
+npm-debug.log*
+yarn-debug.log*
+yarn-error.log*
+
+# Build outputs
+dist
+build
+coverage
+.env
+.env.local
+.env.*.local
+
+# Prisma
+api/prisma/dev.db
+api/prisma/*.sqlite
+
+# Docker volumes
+db-data
+db/
+
+# IDE
+.vscode
+.idea
+.DS_Store
